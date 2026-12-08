@@ -9,10 +9,5 @@
 <h3 align="left">Languages and Tools:</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=angular,react,nextjs,ionic,ts,js,html,css,sass,nodejs,nestjs,java,spring,postgres,mysql,redis,aws,terraform,docker,gitlab,git,figma,postman,webstorm,vscode&perline=13" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,html,css,sass,nodejs,nestjs,java,spring,postgres,mysql,redis,aws,terraform,docker,gitlab,git,figma,postman,webstorm,vscode&perline=12" alt="skills" />
 </p>
-
-<div style="display: flex; flex-direction: row; align-items: center; ">
-  <p style="margin: 0;"><img src="https://github-readme-stats.vercel.app/api?username=f0xer1&show_icons=true&hide_border=true&locale=en&theme=dark" alt="f0xer1" /></p>
-  <p style="margin: 0;"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=f0xer1&show_icons=true&hide_border=true&locale=en&layout=compact&theme=dark" alt="f0xer1" /></p>
-</div>
